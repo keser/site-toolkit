@@ -216,6 +216,32 @@ swatches bind `cir-2023/*`; 03 and 04 fills and key swatches bind `watershed/*`.
 - Remaining graduation: sector compass, water flow, catchment, succession, soil sample, and species
   function still bind Color Roles directly.
 
+### Floor sweep: Property – proposed after Lesson 10 started (2026-11-26)
+Scanned all 17 sheets: 21b, 22b, 31b, 32b–37b, 32.1b–37.1b, 21.1b and the new **32c Final
+integrated plan**. Base map and legend instances were skipped.
+- **Colors:** all bound, apart from two cases, both now fixed:
+  - The 32c planting-area recolor started as raw hex. It now binds Color Roles and alpha copies:
+    amber, teal, `coral/600`, sage Base and Shade, and `*/Tint/25|50`.
+  - The view C/D/E components had an unbound white background. They now bind `Sheet/canvas`, so
+    all six detail sheets inherit it.
+- **Stroke weight:** three key borders at 4 px (22b, 31b, 21.1b) → `weight/lg`. 32c's area badges
+  → `weight/md`. Dot rows (10/12/14 px; scaled on detail sheets) stay exempt per the floor.
+
+**Candidates (not added):**
+1. **Planting-area semantic set**, e.g. Map Semantic `planting/area-1…5` with `stroke` and `fill`.
+   It meets graduation rule 2 once the 35b-family legibility pass (Lesson 10 follow-up #2) reuses
+   the 32c colors. Today it aliases amber, teal, `coral/600`, and sage Base and Shade.
+2. **A second green family, or a yellow-green ramp.** Orchard (area 4) and woodland (area 5) both
+   come from sage. They are told apart only by outline step, fill strength and the area badge. A
+   lighter yellow-green (the hand-picked `#A7C34A`) would separate them. The closest existing color
+   is `Reference/usda-hardiness/7a`, which is reserved for hardiness maps.
+3. **`alpha/sage-700-25`**, only if the woodland fill should read deeper than `sage/Tint/25`
+   (`sage-400` at 25%).
+4. **`alpha/coral-600-*`**, only if the kitchen-garden fill should match its outline's hue. The
+   `coral/Tint/*` copies are `coral-200` (pink).
+5. **Drawing kit: dot-row weights** (already listed as exempt). These are 10, 12 and 14 on lot
+   sheets, scaled ×1.33 and ×2 on detail sheets.
+
 ## Plan (Andrew, 2026-11-15)
 Maps and slides first; the microsite and charts align later.
 
