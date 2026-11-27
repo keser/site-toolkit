@@ -293,6 +293,33 @@ submitted (Andrew): `33c` `4357:5406`, `34c` `4357:6124`, `35c` `4357:6671`, `36
 - **Re-run after the 32c color sweep:** swap the groups again the same way. Key rows don't follow
   the map, so recolor the orchard rows by hand (35c, and any detail that shows area 4).
 
+### Re-run (2026-11-27, after Andrew's 32c sweep)
+- **32c first:** the four dot rows (spruce, espalier, willow, coppice) now bind `dot/sm|md|lg`.
+  Area-badge numbers take `Mono/24/Bold` (they were 22 px with no style; the library has 20 or 24).
+- **The ✕ is a library gap, not a sheet one.** On the map, the remove marker is a vector. The
+  unstyled ✕ glyph (JetBrains Mono Bold 28) is inside the library's `map-site-marker` component,
+  so every key that uses that marker inherits it. Fix it in the library. A per-sheet override
+  would hide the gap. **Candidate:** give the marker glyph a Mono style.
+- **All 12 copies swapped:** 33c–37c, 33.1c–37.1c, and now **32.1c and 32.2c** too. Those two
+  were built on 11-26 as straight 4⁄3× clones with no re-bind (raw weights such as 4, 13.3 and
+  18.7). They follow Option A now. Their 35% dim is per group and survived the swap.
+- **Method, as run:**
+  1. Clone each group of 32c's that the sheet already has. Insert it in the old group's place.
+  2. Scale the clone by the exact ratio (sheet width ÷ 1920, snapped to 4⁄3 or 2). Rounding to
+     1.333 left 2.666 weights.
+  3. Walk the 32c group and its clone side by side, and re-bind each stroke-weight variable,
+     per side for frames.
+  4. Shrink the badges back by 1/k around their centers. **Then re-bind their strokes again,**
+     because the shrink undoes the first re-bind (35.1c needed a patch for this).
+  5. Restore `visible` and `opacity` by layer path from the old copy, then delete the old group.
+- **Before swapping, a dry run** listed old nodes with no path match in 32c. Every one was a node
+  renamed on 32c, so no sheet had local additions to lose.
+- **Floor after:** unbound weights only inside `roof-panel`. Unstyled text only inside scaled
+  library instances (marker letters, tag captions) and the scaled tow lane label on 34.1c, 32.1c
+  and 32.2c, as before. Netting posts have weight 0, the same as 32c.
+- **Key rows by hand:** orchard on 35c → `moss/Tint/50` fill, `moss/Tint` border, matching 32c.
+  No detail sheet shows the orchard as an area swatch.
+
 ## Plan (Andrew, 2026-11-15)
 Maps and slides first; the microsite and charts align later.
 
@@ -305,3 +332,20 @@ Maps and slides first; the microsite and charts align later.
 - **Phase 2 (after the course):** role-based type restructure. Renames are safe now; value
   changes wait, because Canvas submissions link to live deck sections and would re-render.
 - **Phase 3:** align Site Profile chart text and microsite type tokens with four shared chart roles.
+
+### Candidates from the Lesson 10 principles slides (2026-11-27, not added)
+Deck slides 277–278 color each principle's cell to match its circle in Holmgren's principles
+wheel, using the nearest light library token (CIEDE2000). Andrew accepted the result as is. The
+wheel's palette is greyed pastel, and four principles have no token within ΔE 9:
+
+| Principle | Wheel | Nearest token | ΔE | Gap |
+|---|---|---|---|---|
+| 3 · Obtain a yield | `#9bd3ae` | `sage/200` | 9.7 | mint green, between sage (125°) and teal |
+| 4 · Self-regulation | `#92d6e3` | `teal/100` | 9.7 | sky cyan, between teal and cobalt |
+| 6 · Produce no waste | `#b0abd4` | `violet/200` | 9.3 | greyed periwinkle |
+| 7 · Patterns to details | `#c8a0ba` | `magenta/200` | 11.5 | dusty mauve; magenta reads hot pink |
+
+Possible additions, each only if a second use turns up (graduation rule 2): a **mint** ramp and a
+**cyan** ramp, which fill the two widest hue gaps in the cool range, and a **low-chroma** variant
+for violet and magenta. Full mapping: `pdc-pro-2026/lesson-10-energy-economy/work/open-items.md`,
+"Decision log: principle cell colors".
