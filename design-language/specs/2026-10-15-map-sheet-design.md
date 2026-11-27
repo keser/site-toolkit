@@ -95,10 +95,13 @@ files (site files and decks), not to the microsite. Audit and reasons:
   (2026-11-18).
 - **Text:** every text node uses a toolkit text style.
 - **Stroke weight:** binds the `Stroke` collection. Off-token weights snap to a neighbor
-  (1.5 → 2, 2.5 → 3, 5 → 4, or 6 for emphasis). **Exempt:** dot rows (a dash pattern starting
-  under 1, round caps), where the weight sets the dot size. They are a drawing-kit candidate.
-- **Alphas:** a translucent color binds an `alpha/<hue>-<step>-<percent>` Ramps copy. If the step
-  you need has none, add it (Ramps, `tokens/ramps.json`, Styles page) rather than typing hex.
+  (1.5 → 2, 2.5 → 3, 5 → 4, or 6 for emphasis). **Dot rows** (a dash pattern starting under 1,
+  round caps), where the weight sets the dot size, bind `dot/sm|md|lg` (10, 12, 14), added
+  2026-11-27. A detail sheet takes its overview's dot token, like any other stroke. The dash and gap
+  stay raw: Figma can't bind a dash pattern.
+- **Alphas:** a translucent color binds an `alpha/<hue>-<step>-<percent>` Ramps copy, ideally
+  through Color Roles `<hue>/<Tint|Base|Shade>/<25|50>` (every hue has all six, 2026-11-27). If
+  the step you need has none, add it (Ramps, `tokens/ramps.json`, Styles page) rather than typing hex.
 - **Nothing from the slide template file** (`Template – PDC-PRO`): no `Pill`, no
   `TEMPLATE: PDC PRO` variables, no `Custom Style` variables.
 

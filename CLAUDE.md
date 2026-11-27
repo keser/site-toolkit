@@ -105,7 +105,7 @@ settled.
   so the owner's manual tweaks survive. The page is now one section per collection (Color ramps, Color roles,
   Fill styles, Stroke, Typography, Charts, Species, Sheet & map display, Map semantic, Page). To add a
   token, clone a sibling row or swatch, rebind its fills, and resize the section to fit. Give a
-  translucent (alpha) swatch an explicit backing: white for Light, charcoal/900 for Dark. Hue order in docs: magenta, coral, amber, gold, sage, teal,
+  translucent (alpha) swatch an explicit backing: white for Light, charcoal/900 for Dark. Hue order in docs: magenta, coral, amber, gold, moss, sage, teal,
   cobalt, violet, slate, charcoal, neutral.
 - **Navigation is generated too, in both files.** Each page (except Cover) has a `Contents` section left of its
   content: a linked list of the page's top-level sections, built from `doc-toc-item` instances
@@ -132,6 +132,9 @@ settled.
     Check those keys too, or a floor scan reports bound strokes as unbound.
   - `findAll` from a component doesn't always reach into nested instances; walk instance children
     explicitly when scanning for overrides.
+  - Paint styles live in per-hue folders, so `moveLocalPaintStyleAfter` across hues throws. Use
+    `moveLocalPaintFolderAfter`. Its order comes out reversed in `getLocalPaintStylesAsync`; the
+    effect-folder version doesn't. Read the order back after moving.
 
 ## Working rules
 - The course rubric is a floor, not the scope. Track every site view and dataset that makes the

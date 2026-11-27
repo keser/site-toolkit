@@ -53,11 +53,11 @@ plans refer to those pages by name.
 ## Pieces
 Every color variable aliases a **Ramps** primitive; no other collection holds a raw value.
 
-- **Ramps:** ten hues of nine steps (50 → 800), plus charcoal/900, neutral white and black, and
+- **Ramps:** eleven hues of nine steps (50 → 800), plus charcoal/900, neutral white and black, and
   translucent `alpha/<hue>-<step>-<percent>` copies. Figma can't alias a color and change its
   alpha, so each alpha entry copies its base step; the check below fails if one drifts.
-- **Color Roles and fill styles:** each hue's Tint, Base, and Shade, plus Tint at 50% and 25%. The
-  50 paint styles all bind these. History: `specs/2026-09-28-map-design-system-design.md`,
+- **Color Roles and fill styles:** each hue's Tint, Base, and Shade, each also at 50% and 25%
+  (Base and Shade alphas added 2026-11-27). The 55 paint styles all bind these. History: `specs/2026-09-28-map-design-system-design.md`,
   `specs/2026-10-10-map-tokens-v2-design.md`, and `specs/2026-10-11-map-tokens-v3-design.md`.
 - **Charts:** Chart Semantic, Chart Neutral, and Chart Categorical, Light and Dark. History:
   `specs/2026-10-14-chart-tokens-design.md`.

@@ -242,6 +242,30 @@ integrated plan**. Base map and legend instances were skipped.
 5. **Drawing kit: dot-row weights** (already listed as exempt). These are 10, 12 and 14 on lot
    sheets, scaled ×1.33 and ×2 on detail sheets.
 
+### Candidates resolved (2026-11-27)
+Andrew's calls on the 11-26 candidates, before his final color sweep:
+- **New `moss` ramp** (candidate 2). Hue 120° in OKLCH, between gold (93°) and sage (125°). It
+  uses the same lightness ladder as every ramp (0.955 → 0.30) with more chroma than sage, kept
+  inside sRGB. Its role steps match sage (Tint 400, Base 500, Shade 700) because its contrasts
+  match: black on 400 is 7.1:1, white on 700 is 9.4:1. `moss/100` `#d6eb95` is ΔE2000 2.6 from the
+  slide template's `Green 100` `#cbec95`, against 9.0 for `sage/100`. Andrew rebinds `Green 100`
+  by hand.
+  - 32c check (CIEDE2000, worst of normal, deutan, protan and tritan): orchard vs woodland goes
+    from 18.8 (sage/500 vs sage/700) to 30.5 with orchard on `moss/400` and woodland on
+    `sage/700`. Orchard on `moss/500` would sit 2.4 from `gold/500` under deutan, so use 400.
+- **Uniform alphas** (candidates 3 and 4, by generalizing them). Every hue now has Color Roles
+  `<hue>/Base/25|50` and `<hue>/Shade/25|50`, aliasing new `alpha/<hue>-500-*` and
+  `alpha/<hue>-700-*` copies. That adds 44 roles and 42 Ramps copies (`cobalt-700-50` and
+  `violet-500-25` already existed). Candidate 3 is `sage/Shade/25`. Candidate 4's
+  `coral-600` is not a role step; `coral/Base/25|50` (500) is the nearest.
+- **Dot weights** (candidate 5). Stroke gains `dot/sm|md|lg` = 10, 12, 14. The floor's exemption is
+  removed. Detail sheets follow Option A, so their scaled dots (13.3, 20) shrink to the overview
+  size.
+- **Styles page:** a moss ramp row, Tint, Base and Shade role rows, a fill-styles block and a
+  Casing sample; /50 and /25 swatches on every Base and Shade row; three dot rows under Weights.
+  Moss styles: 5 fill styles plus `moss/Casing`.
+- **Planting-area set** (candidate 1) waits for the layer-sheet pass (L10 follow-up #2).
+
 ## Plan (Andrew, 2026-11-15)
 Maps and slides first; the microsite and charts align later.
 
