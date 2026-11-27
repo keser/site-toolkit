@@ -266,6 +266,33 @@ Andrew's calls on the 11-26 candidates, before his final color sweep:
   Moss styles: 5 fill styles plus `moss/Casing`.
 - **Planting-area set** (candidate 1) waits for the layer-sheet pass (L10 follow-up #2).
 
+### Layer-sheet legibility pass (L10 follow-up #2, 2026-11-27)
+The 32c rules now apply to the layer sheets as new copies, so the graded `b` sheets stay as
+submitted (Andrew): `33c` `4357:5406`, `34c` `4357:6124`, `35c` `4357:6671`, `36c` `4357:7223`,
+`37c` `4357:7736`; details `33.1c` `4357:11464`, `34.1c` `4357:12043`, `35.1c` `4357:10619`,
+`36.1c` `4357:12597`, `37.1c` `4357:13115`. 32.1b has no `c` copy; 32.1c and 32.2c replace it.
+- **Method:** clone the `b` sheet, then swap each `concept plan (local)` group for a clone of 32c's
+  same-named group. On detail sheets the clone is rescaled (2× or 4⁄3×), each stroke re-binds its
+  32c token (Option A), and the area badges shrink back to overview size. 32c hides layers to keep
+  the integrated plan readable (zones, car and walk paths, soil sponge, runoff, water access,
+  animals, nutrient flows), so each copy restores the `b` sheet's visibility by layer path.
+- **Key rows:** gravel trench solid (A1); haul path `charcoal/Shade`; "tractor link" → "tractor
+  path"; vegetation rows take the area hues and an "· area N" suffix; the lilac garden is a
+  dashed teal outline over the area 2 fill (A10); "willow & coppice rows" splits into two rows
+  (areas 1 and 3); pond aerator is a cobalt circle; "remove" is the ✕ marker row; "low-voltage
+  run" → "solar wire".
+- **A4 fixes the `b` sheets also needed:** dot rows (spruce, willow, coppice, espalier), solar wire
+  and clothes line used `Cap=Single`, which draws an arrowhead. They are `Cap=None` now. Numbered
+  habitat markers on 37c and 37.1c are hexagons, since circle = water.
+- **A11:** task codes removed from detail key descriptions ("(C5)", "(R4, R5)", "(S2)", "(S11)" and
+  similar).
+- **Floor scan:** no raw paints. The unbound weights match the `b` sheets and sit inside library
+  instances (`map-region-sample` borders, `roof-panel`). Unstyled text is inherited from 32c: its
+  area-badge numbers and the ✕ marker have no text style. Give them a Mono style in 32c and
+  re-run.
+- **Re-run after the 32c color sweep:** swap the groups again the same way. Key rows don't follow
+  the map, so recolor the orchard rows by hand (35c, and any detail that shows area 4).
+
 ## Plan (Andrew, 2026-11-15)
 Maps and slides first; the microsite and charts align later.
 
